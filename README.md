@@ -1,64 +1,96 @@
 # Jujar Merchant, ACA, CISA, B.Com
 
-**Audit Senior Associate III | Chartered Accountant | Certified Information Systems Auditor**
+**Chartered Accountant · Information Systems Auditor · Open-source tool builder**
 
-> Chartered Accountant by profession. Spreadsheet exterminator by choice. Building open-source tools for problems that shouldn't require another subscription.
+Chartered accountant by profession. Spreadsheet exterminator by choice.
 
-I work at the intersection of financial reporting, external audit, data integrity and technology. My professional experience informs the independent open-source tools I build: small, transparent utilities that make recurring accounting and spreadsheet tasks more efficient and reproducible.
+I build practical, privacy-conscious tools for everyday financial data, spreadsheet and document workflows. My goal is simple: make repetitive work easier to check, reproduce and automate without another subscription.
 
-## Professional background
+[Explore my open-source tools](https://github.com/jujarmerchant-hub/audit-csv-checks) · [Automated test results](https://github.com/jujarmerchant-hub/audit-csv-checks/actions) · [Contribute](https://github.com/jujarmerchant-hub/audit-csv-checks/blob/main/CONTRIBUTING.md)
 
-- **Grant Thornton LLP — External Audit, Audit Senior Associate III**
-- Financial statement audits, audit planning, risk assessment, materiality and substantive analytical procedures.
-- Experience with insurance and financial services engagements, financial reporting and investment-related audit procedures.
-- Financial data reconciliation, journal entry analysis, audit documentation and internal control considerations.
+## Professional experience
 
-**Qualifications:** ACA (Associate Chartered Accountant) · CISA (Certified Information Systems Auditor) · Bachelor of Commerce (B.Com)
+**Grant Thornton LLP — External Audit | Audit Senior Associate III**
 
-## Open-source portfolio
+My background spans financial statement audits, risk assessment, audit planning, financial reporting and substantive analytics, with experience in insurance and financial services engagements.
 
-Twenty-two practical tools, organized in four related toolkits. These are early-stage independent projects, with synthetic examples and automated tests.
-
-| Project | What it helps you do |
+| Domain | Experience and interests |
 | --- | --- |
-| [Audit CSV Checks](https://github.com/jujarmerchant-hub/audit-csv-checks) | Validate journal entries, trial balances and transaction reconciliations |
-| [Excel Merge](https://github.com/jujarmerchant-hub/audit-csv-checks/tree/main/spreadsheet-tools#1-merge-excel-files) | Consolidate multiple Excel exports and retain source-file traceability |
-| [Excel Split](https://github.com/jujarmerchant-hub/audit-csv-checks/tree/main/spreadsheet-tools#2-split-by-category) | Separate transactions by department, location or other category |
-| [Excel Compare](https://github.com/jujarmerchant-hub/audit-csv-checks/tree/main/spreadsheet-tools#3-compare-two-versions) | Identify added, missing and changed records between versions |
+| Accounting & audit | Financial reporting, audit planning, materiality, substantive procedures, documentation |
+| Financial analytics | Trial balances, journal entries, reconciliations, investment-related audit procedures |
+| Information systems | Data integrity, internal control considerations, reproducible checks |
+| Technology | Python, Excel automation, CSV processing, PDF utilities, AI-assisted development |
+
+**Professional qualifications:** ACA (Associate Chartered Accountant), CISA (Certified Information Systems Auditor), Bachelor of Commerce (B.Com).
+
+## Featured open-source work
+
+| Toolkit | Scope | Tests in suite |
+| --- | --- | ---: |
+| [Audit CSV Checks](https://github.com/jujarmerchant-hub/audit-csv-checks) | Financial data validation and reconciliation | 16 |
+| [Excel Desk Tools](https://github.com/jujarmerchant-hub/audit-csv-checks/tree/main/spreadsheet-tools) | Five spreadsheet utilities and an experimental desktop launcher | 12 |
+| [PDF Desk Tools](https://github.com/jujarmerchant-hub/audit-csv-checks/tree/main/pdf-tools) | Five document and form utilities | 13 |
+| [Office Survival Kit](https://github.com/jujarmerchant-hub/audit-csv-checks/tree/main/office-survival-kit) | Eleven practical office utilities with a sense of humor | 20 |
+
+**22 utilities · 4 toolkits · 61 unit tests · MIT license**
+
+All four [automated testing workflows](https://github.com/jujarmerchant-hub/audit-csv-checks/actions) passed at the time of this profile update (December 5, 2026). These are early-stage tools, not established production services; test success is not a guarantee of correctness for every input.
+
+### Financial data
+
+- [Audit CSV Checks](https://github.com/jujarmerchant-hub/audit-csv-checks): journal-entry checks, trial balance validation and exact transaction reconciliation.
+
+### Excel Desk Tools
+
+| Utility | Purpose |
+| --- | --- |
+| [Excel Merge](https://github.com/jujarmerchant-hub/audit-csv-checks/tree/main/spreadsheet-tools#1-merge-excel-files) | Combine matching exports with source-file traceability |
+| [Excel Split](https://github.com/jujarmerchant-hub/audit-csv-checks/tree/main/spreadsheet-tools#2-split-by-category) | Split rows into worksheets by category |
+| [Excel Compare](https://github.com/jujarmerchant-hub/audit-csv-checks/tree/main/spreadsheet-tools#3-compare-two-versions) | Identify new, missing and changed records |
 | [Excel Clean](https://github.com/jujarmerchant-hub/audit-csv-checks/tree/main/spreadsheet-tools#4-clean-a-worksheet) | Trim text, remove blank rows and optionally deduplicate |
-| [Workbook Inventory](https://github.com/jujarmerchant-hub/audit-csv-checks/tree/main/spreadsheet-tools#5-workbook-inventory) | Review workbook tabs, visibility, populated cells, formulas and error counts |
-| [PDF Merge](https://github.com/jujarmerchant-hub/audit-csv-checks/tree/main/pdf-tools#merge-pdfs) | Combine ordinary PDFs into one document |
+| [Workbook Inventory](https://github.com/jujarmerchant-hub/audit-csv-checks/tree/main/spreadsheet-tools#5-workbook-inventory) | Inspect tabs, visibility, populated cells, formulas and errors |
+
+### PDF Desk Tools
+
+| Utility | Purpose |
+| --- | --- |
+| [PDF Merge](https://github.com/jujarmerchant-hub/audit-csv-checks/tree/main/pdf-tools#merge-pdfs) | Combine ordinary PDFs |
 | [PDF Page Extractor](https://github.com/jujarmerchant-hub/audit-csv-checks/tree/main/pdf-tools#extract-and-reorder-pages) | Select, split and reorder pages |
 | [PDF Rotation](https://github.com/jujarmerchant-hub/audit-csv-checks/tree/main/pdf-tools#rotate-pages) | Correct selected page orientations |
-| [PDF Text Export](https://github.com/jujarmerchant-hub/audit-csv-checks/tree/main/pdf-tools#export-pdf-text) | Extract embedded text into a local text file |
-| [PDF Form Filler](https://github.com/jujarmerchant-hub/audit-csv-checks/tree/main/pdf-tools#inspect-and-fill-forms) | Inspect and populate simple fillable AcroForm text fields |
+| [PDF Text Export](https://github.com/jujarmerchant-hub/audit-csv-checks/tree/main/pdf-tools#export-pdf-text) | Export embedded text |
+| [PDF Form Filler](https://github.com/jujarmerchant-hub/audit-csv-checks/tree/main/pdf-tools#inspect-and-fill-forms) | Inspect and fill simple AcroForm text fields |
 
-[Explore the source code](https://github.com/jujarmerchant-hub/audit-csv-checks) · [View automated test runs](https://github.com/jujarmerchant-hub/audit-csv-checks/actions) · [Read contribution guidelines](https://github.com/jujarmerchant-hub/audit-csv-checks/blob/main/CONTRIBUTING.md)
-
-## Office Survival Kit
+### Office Survival Kit
 
 *Serious tools for the absurdities of office life.*
 
-| Tool | What it does |
+| Utility | Purpose |
 | --- | --- |
-| [Excelorcist](https://github.com/jujarmerchant-hub/audit-csv-checks/tree/main/office-survival-kit#1-excelorcist) | Find hidden sheets, errors, formula reference risks and numeric constants |
-| [Final Final V7](https://github.com/jujarmerchant-hub/audit-csv-checks/tree/main/office-survival-kit#2-final-final-v7) | Find byte-identical files and confusing version names |
-| [Trust Me, It Ties](https://github.com/jujarmerchant-hub/audit-csv-checks/tree/main/office-survival-kit#3-trust-me-it-ties) | Investigate unmatched IDs and amount differences, including rounding tolerances |
-| [PDF Frankenstein](https://github.com/jujarmerchant-hub/audit-csv-checks/tree/main/office-survival-kit#4-pdf-frankenstein) | Build PDF document packs with contents, bookmarks and page numbers |
-| [Spreadsheet Crime Scene](https://github.com/jujarmerchant-hub/audit-csv-checks/tree/main/office-survival-kit#5-spreadsheet-crime-scene) | Compare formulas and cell values between workbook versions |
+| [Excelorcist](https://github.com/jujarmerchant-hub/audit-csv-checks/tree/main/office-survival-kit#1-excelorcist) | Find hidden sheets, error cells and formula-reference risks |
+| [Final Final V7](https://github.com/jujarmerchant-hub/audit-csv-checks/tree/main/office-survival-kit#2-final-final-v7) | Identify identical files and confusing version names |
+| [Trust Me, It Ties](https://github.com/jujarmerchant-hub/audit-csv-checks/tree/main/office-survival-kit#3-trust-me-it-ties) | Investigate unmatched transactions and rounding differences |
+| [PDF Frankenstein](https://github.com/jujarmerchant-hub/audit-csv-checks/tree/main/office-survival-kit#4-pdf-frankenstein) | Assemble document packs with contents, bookmarks and page numbers |
+| [Spreadsheet Crime Scene](https://github.com/jujarmerchant-hub/audit-csv-checks/tree/main/office-survival-kit#5-spreadsheet-crime-scene) | Compare cell values and formulas across workbook versions |
 | [Corporate Translator](https://github.com/jujarmerchant-hub/audit-csv-checks/tree/main/office-survival-kit#6-corporate-translator) | Replace common corporate jargon with plain English |
-| [The Attachment Police](https://github.com/jujarmerchant-hub/audit-csv-checks/tree/main/office-survival-kit#7-the-attachment-police) | Flag missing attachment lists, placeholders and vague deadlines |
-| [Ctrl Alt Audit](https://github.com/jujarmerchant-hub/audit-csv-checks/tree/main/office-survival-kit#8-ctrl-alt-audit) | Select reproducible random or grouped samples |
-| [Deadline Denial](https://github.com/jujarmerchant-hub/audit-csv-checks/tree/main/office-survival-kit#9-deadline-denial) | Flag overdue tasks and workload beyond estimated capacity |
-| [Reply All Survivor](https://github.com/jujarmerchant-hub/audit-csv-checks/tree/main/office-survival-kit#10-reply-all-survivor) | Review exported messages for repetition, large recipient lists and questions |
+| [The Attachment Police](https://github.com/jujarmerchant-hub/audit-csv-checks/tree/main/office-survival-kit#7-the-attachment-police) | Flag missing attachment lists, placeholders and relative deadlines |
+| [Ctrl Alt Audit](https://github.com/jujarmerchant-hub/audit-csv-checks/tree/main/office-survival-kit#8-ctrl-alt-audit) | Generate reproducible random or grouped samples |
+| [Deadline Denial](https://github.com/jujarmerchant-hub/audit-csv-checks/tree/main/office-survival-kit#9-deadline-denial) | Review overdue tasks and estimated workload |
+| [Reply All Survivor](https://github.com/jujarmerchant-hub/audit-csv-checks/tree/main/office-survival-kit#10-reply-all-survivor) | Flag repeated messages, large recipient lists and questions |
 | [Where Did My Money Go?](https://github.com/jujarmerchant-hub/audit-csv-checks/tree/main/office-survival-kit#11-where-did-my-money-go) | Summarize expenses and flag possible recurring charges |
 
-## Interests and development approach
+## How I build
 
-- Financial data analytics, accounting education and audit automation
-- Python, Excel, CSV, PDF and practical workflow tooling
-- Reproducible checks, clear documentation and privacy-conscious local processing
-- AI-assisted development with testing, transparent limitations and human review
+- **Local first:** the utilities process files locally and do not require a hosted AI service.
+- **Testable by design:** synthetic examples, automated regression tests and documented limitations.
+- **Transparent development:** AI-assisted implementation with testing and a commitment to human review.
+- **Respect for privacy:** public examples contain synthetic data, not client or employer records.
 
-I welcome focused contributions, constructive feedback and reproducible bug reports. These projects are personal, independent initiatives and do not represent or imply endorsement by my employer. No client or employer data is used in the public examples. The tools do not provide audit assurance.
+## What's next
 
+I am interested in improving usability, broadening file compatibility, expanding regression coverage and incorporating genuine user feedback. Contributions, reproducible bug reports and practical feature requests are welcome.
+
+[Report an issue](https://github.com/jujarmerchant-hub/audit-csv-checks/issues/new) · [Contribution guide](https://github.com/jujarmerchant-hub/audit-csv-checks/blob/main/CONTRIBUTING.md) · [Security policy](https://github.com/jujarmerchant-hub/audit-csv-checks/blob/main/SECURITY.md)
+
+---
+
+*These are personal, independent projects, not employer-endorsed products. They are not a substitute for professional judgment or audit procedures. No claims of established adoption, downloads or third-party contributions are made.*
