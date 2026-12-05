@@ -8,17 +8,20 @@ I build practical, privacy-conscious tools for everyday financial data, spreadsh
 
 [Explore my open-source tools](https://github.com/jujarmerchant-hub/audit-csv-checks) · [Automated test results](https://github.com/jujarmerchant-hub/audit-csv-checks/actions) · [Contribute](https://github.com/jujarmerchant-hub/audit-csv-checks/blob/main/CONTRIBUTING.md)
 
-## New to GitHub?
+## Free Windows tools — no coding required
 
-**Free Windows tools for accountants and office workers.** Merge Excel files, split or compare workbooks, combine PDFs, fill PDF forms and check financial data.
+**[Download Office Desk for Windows (.exe)](https://github.com/jujarmerchant-hub/audit-csv-checks/releases/download/desktop-v0.1.0/OfficeDesk-Windows-x64.exe)** · [Official release and checksums](https://github.com/jujarmerchant-hub/audit-csv-checks/releases/tag/desktop-v0.1.0) · [See all 24 actions](https://github.com/jujarmerchant-hub/audit-csv-checks/blob/main/TOOL-FINDER.md)
 
-| Start here | What you'll find |
+One portable application includes every public utility below, from Excel and PDF merging to Excelorcist, PDF Frankenstein, Final Final V7 and Corporate Translator. Download, double-click, select a tool and run. No separate Python installation required.
+
+| Need help getting started? | Open this |
 | --- | --- |
-| [Office Desk for Windows — download and build status](https://github.com/jujarmerchant-hub/audit-csv-checks/tree/main/desktop) | A portable graphical app; no separate Python install once the executable is released |
-| [GitHub for absolute beginners](https://github.com/jujarmerchant-hub/audit-csv-checks/blob/main/START-HERE.md) | Click-to-expand tool picker, three-step guide and a quick quiz |
-| [Releases](https://github.com/jujarmerchant-hub/audit-csv-checks/releases) | Ready-to-use downloads when available |
+| Find the right tool for a task | [Complete tool finder](https://github.com/jujarmerchant-hub/audit-csv-checks/blob/main/TOOL-FINDER.md) |
+| Learn GitHub by clicking | [Interactive offline tutorial (.html)](https://github.com/jujarmerchant-hub/audit-csv-checks/releases/download/desktop-v0.1.0/learn-github.html) |
+| Step-by-step instructions | [GitHub for absolute beginners](https://github.com/jujarmerchant-hub/audit-csv-checks/blob/main/START-HERE.md) |
+| Try fake data before using your own | [Practice files](https://github.com/jujarmerchant-hub/audit-csv-checks/tree/main/sample-inputs) |
 
-The first Windows executable is published only after the Windows test and build workflow succeeds. The source remains available.
+The Windows build and release completed successfully: all four backend test suites and packaged startup checks passed. [See build results](https://github.com/jujarmerchant-hub/audit-csv-checks/actions/runs/47550297542). The Windows x64 executable is unsigned and experimental; respect your device's security policies and review outputs.
 
 ## Professional experience
 
@@ -75,6 +78,8 @@ All four [automated testing workflows](https://github.com/jujarmerchant-hub/audi
 ### Office Survival Kit
 
 *Serious tools for the absurdities of office life.*
+
+All eleven funny utilities are included in the [same Windows download](https://github.com/jujarmerchant-hub/audit-csv-checks/releases/download/desktop-v0.1.0/OfficeDesk-Windows-x64.exe). Choose the named tool from the Office survival or Audit & money section; see the [plain-English tool finder](https://github.com/jujarmerchant-hub/audit-csv-checks/blob/main/TOOL-FINDER.md).
 
 | Utility | Purpose |
 | --- | --- |
