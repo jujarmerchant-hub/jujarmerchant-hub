@@ -2,6 +2,8 @@
 
 **Audit Senior Associate III | Chartered Accountant | Certified Information Systems Auditor**
 
+> Chartered Accountant by profession. Spreadsheet exterminator by choice. Building open-source tools for problems that shouldn't require another subscription.
+
 I work at the intersection of financial reporting, external audit, data integrity and technology. My professional experience informs the independent open-source tools I build: small, transparent utilities that make recurring accounting and spreadsheet tasks more efficient and reproducible.
 
 ## Professional background
@@ -15,7 +17,7 @@ I work at the intersection of financial reporting, external audit, data integrit
 
 ## Open-source portfolio
 
-Eleven practical tools, organized in three related toolkits. These are early-stage independent projects, with synthetic examples and automated tests.
+Twenty-two practical tools, organized in four related toolkits. These are early-stage independent projects, with synthetic examples and automated tests.
 
 | Project | What it helps you do |
 | --- | --- |
@@ -32,6 +34,24 @@ Eleven practical tools, organized in three related toolkits. These are early-sta
 | [PDF Form Filler](https://github.com/jujarmerchant-hub/audit-csv-checks/tree/main/pdf-tools#inspect-and-fill-forms) | Inspect and populate simple fillable AcroForm text fields |
 
 [Explore the source code](https://github.com/jujarmerchant-hub/audit-csv-checks) · [View automated test runs](https://github.com/jujarmerchant-hub/audit-csv-checks/actions) · [Read contribution guidelines](https://github.com/jujarmerchant-hub/audit-csv-checks/blob/main/CONTRIBUTING.md)
+
+## Office Survival Kit
+
+*Serious tools for the absurdities of office life.*
+
+| Tool | What it does |
+| --- | --- |
+| [Excelorcist](https://github.com/jujarmerchant-hub/audit-csv-checks/tree/main/office-survival-kit#1-excelorcist) | Find hidden sheets, errors, formula reference risks and numeric constants |
+| [Final Final V7](https://github.com/jujarmerchant-hub/audit-csv-checks/tree/main/office-survival-kit#2-final-final-v7) | Find byte-identical files and confusing version names |
+| [Trust Me, It Ties](https://github.com/jujarmerchant-hub/audit-csv-checks/tree/main/office-survival-kit#3-trust-me-it-ties) | Investigate unmatched IDs and amount differences, including rounding tolerances |
+| [PDF Frankenstein](https://github.com/jujarmerchant-hub/audit-csv-checks/tree/main/office-survival-kit#4-pdf-frankenstein) | Build PDF document packs with contents, bookmarks and page numbers |
+| [Spreadsheet Crime Scene](https://github.com/jujarmerchant-hub/audit-csv-checks/tree/main/office-survival-kit#5-spreadsheet-crime-scene) | Compare formulas and cell values between workbook versions |
+| [Corporate Translator](https://github.com/jujarmerchant-hub/audit-csv-checks/tree/main/office-survival-kit#6-corporate-translator) | Replace common corporate jargon with plain English |
+| [The Attachment Police](https://github.com/jujarmerchant-hub/audit-csv-checks/tree/main/office-survival-kit#7-the-attachment-police) | Flag missing attachment lists, placeholders and vague deadlines |
+| [Ctrl Alt Audit](https://github.com/jujarmerchant-hub/audit-csv-checks/tree/main/office-survival-kit#8-ctrl-alt-audit) | Select reproducible random or grouped samples |
+| [Deadline Denial](https://github.com/jujarmerchant-hub/audit-csv-checks/tree/main/office-survival-kit#9-deadline-denial) | Flag overdue tasks and workload beyond estimated capacity |
+| [Reply All Survivor](https://github.com/jujarmerchant-hub/audit-csv-checks/tree/main/office-survival-kit#10-reply-all-survivor) | Review exported messages for repetition, large recipient lists and questions |
+| [Where Did My Money Go?](https://github.com/jujarmerchant-hub/audit-csv-checks/tree/main/office-survival-kit#11-where-did-my-money-go) | Summarize expenses and flag possible recurring charges |
 
 ## Interests and development approach
 
