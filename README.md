@@ -15,7 +15,7 @@ I work at the intersection of financial reporting, external audit, data integrit
 
 ## Open-source portfolio
 
-Six practical tools, organized in two related toolkits. These are early-stage independent projects, with synthetic examples and automated tests.
+Eleven practical tools, organized in three related toolkits. These are early-stage independent projects, with synthetic examples and automated tests.
 
 | Project | What it helps you do |
 | --- | --- |
@@ -25,13 +25,18 @@ Six practical tools, organized in two related toolkits. These are early-stage in
 | [Excel Compare](https://github.com/jujarmerchant-hub/audit-csv-checks/tree/main/spreadsheet-tools#3-compare-two-versions) | Identify added, missing and changed records between versions |
 | [Excel Clean](https://github.com/jujarmerchant-hub/audit-csv-checks/tree/main/spreadsheet-tools#4-clean-a-worksheet) | Trim text, remove blank rows and optionally deduplicate |
 | [Workbook Inventory](https://github.com/jujarmerchant-hub/audit-csv-checks/tree/main/spreadsheet-tools#5-workbook-inventory) | Review workbook tabs, visibility, populated cells, formulas and error counts |
+| [PDF Merge](https://github.com/jujarmerchant-hub/audit-csv-checks/tree/main/pdf-tools#merge-pdfs) | Combine ordinary PDFs into one document |
+| [PDF Page Extractor](https://github.com/jujarmerchant-hub/audit-csv-checks/tree/main/pdf-tools#extract-and-reorder-pages) | Select, split and reorder pages |
+| [PDF Rotation](https://github.com/jujarmerchant-hub/audit-csv-checks/tree/main/pdf-tools#rotate-pages) | Correct selected page orientations |
+| [PDF Text Export](https://github.com/jujarmerchant-hub/audit-csv-checks/tree/main/pdf-tools#export-pdf-text) | Extract embedded text into a local text file |
+| [PDF Form Filler](https://github.com/jujarmerchant-hub/audit-csv-checks/tree/main/pdf-tools#inspect-and-fill-forms) | Inspect and populate simple fillable AcroForm text fields |
 
 [Explore the source code](https://github.com/jujarmerchant-hub/audit-csv-checks) · [View automated test runs](https://github.com/jujarmerchant-hub/audit-csv-checks/actions) · [Read contribution guidelines](https://github.com/jujarmerchant-hub/audit-csv-checks/blob/main/CONTRIBUTING.md)
 
 ## Interests and development approach
 
 - Financial data analytics, accounting education and audit automation
-- Python, Excel, CSV and practical workflow tooling
+- Python, Excel, CSV, PDF and practical workflow tooling
 - Reproducible checks, clear documentation and privacy-conscious local processing
 - AI-assisted development with testing, transparent limitations and human review
 
