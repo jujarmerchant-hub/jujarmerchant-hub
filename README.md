@@ -10,7 +10,15 @@ I build practical, privacy-conscious tools for everyday financial data, spreadsh
 
 ## New to GitHub?
 
-**[Start here — GitHub for absolute beginners](https://github.com/jujarmerchant-hub/audit-csv-checks/blob/main/START-HERE.md)**. No coding experience required to follow the guide. Learn how to download the tools, install Python and merge your first Excel files, step by step.
+**Free Windows tools for accountants and office workers.** Merge Excel files, split or compare workbooks, combine PDFs, fill PDF forms and check financial data.
+
+| Start here | What you'll find |
+| --- | --- |
+| [Office Desk for Windows — download and build status](https://github.com/jujarmerchant-hub/audit-csv-checks/tree/main/desktop) | A portable graphical app; no separate Python install once the executable is released |
+| [GitHub for absolute beginners](https://github.com/jujarmerchant-hub/audit-csv-checks/blob/main/START-HERE.md) | Click-to-expand tool picker, three-step guide and a quick quiz |
+| [Releases](https://github.com/jujarmerchant-hub/audit-csv-checks/releases) | Ready-to-use downloads when available |
+
+The first Windows executable is published only after the Windows test and build workflow succeeds. The source remains available.
 
 ## Professional experience
 
