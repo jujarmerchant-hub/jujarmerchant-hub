@@ -8,6 +8,10 @@ I build practical, privacy-conscious tools for everyday financial data, spreadsh
 
 [Explore my open-source tools](https://github.com/jujarmerchant-hub/audit-csv-checks) · [Automated test results](https://github.com/jujarmerchant-hub/audit-csv-checks/actions) · [Contribute](https://github.com/jujarmerchant-hub/audit-csv-checks/blob/main/CONTRIBUTING.md)
 
+## New to GitHub?
+
+**[Start here — GitHub for absolute beginners](https://github.com/jujarmerchant-hub/audit-csv-checks/blob/main/START-HERE.md)**. No coding experience required to follow the guide. Learn how to download the tools, install Python and merge your first Excel files, step by step.
+
 ## Professional experience
 
 **Grant Thornton LLP — External Audit | Audit Senior Associate III**
